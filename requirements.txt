@@ -1,0 +1,2 @@
+qbittorrent-api>=2024.5.62
+python-dotenv>=1.0.1

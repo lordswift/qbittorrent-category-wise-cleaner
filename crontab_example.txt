@@ -1,0 +1,2 @@
+# Example: run every day at 03:30
+30 3 * * * /bin/bash -lc '/mnt/main/Shared/Backups/NAS/scripts/qbt-cleaner/run_cleaner.sh >> /mnt/main/Shared/Backups/NAS/scripts/qbt-cleaner/logs/cron.log 2>&1'
